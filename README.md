@@ -10,7 +10,7 @@
 
 ---
 
-## `> WHO AM I`
+
 
 👋 Hey! I'm **Palash Dewangan**, a Backend Developer passionate about building reliable, scalable, and efficient software systems.
 
