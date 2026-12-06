@@ -10,28 +10,17 @@
 
 ---
 
-## `> WHOAMI`
+## `> WHO AM I`
 
-```java
-public class Palash {
+👋 Hey! I'm **Palash Dewangan**, a Backend Developer passionate about building reliable, scalable, and efficient software systems.
 
-    String role = "Backend Software Engineer";
-    String primaryLanguage = "Java";
+- ⚡ Focused on Java and Spring Boot backend development.
+- 🏗️ Interested in system design and software architecture.
+- 🧠 Practicing Data Structures & Algorithms.
+- 🔐 Exploring secure APIs, database management, and scalable applications.
+- 🚀 Building real-world software engineering projects.
 
-    String[] interests = {
-        "Backend Engineering",
-        "Data Structures & Algorithms",
-        "System Design",
-        "Database Management",
-        "Software Architecture"
-    };
-
-    String currentFocus = "Building scalable software";
-
-    String mindset = "Learn. Build. Optimize. Repeat.";
-}
-```
-
+**Engineering Philosophy:** Build with precision. Solve with logic. Scale with confidence.
 - 🔭 Working on backend-focused software engineering projects.
 - 🌱 Learning advanced Java, Spring Boot, and system design.
 - 🧠 Practicing Data Structures and Algorithms.
