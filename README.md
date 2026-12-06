@@ -1,4 +1,4 @@
-# 👨‍💻 PALASH | BACKEND SOFTWARE ENGINEER
+# 👨‍💻 PALASH DEWANGAN| BACKEND SOFTWARE ENGINEER
 
 <div align="center">
 
@@ -94,7 +94,7 @@ public class Palash {
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira%20Code&ext=heatmap" width="80%" />
+<img src="https://leetcard.jacoblin.cool/palash_dexxter?theme=dark&font=Fira%20Code&ext=heatmap" width="80%" />
 
 </div>
 
