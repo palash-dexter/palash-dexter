@@ -31,8 +31,8 @@ I'm **Palash Dewangan**, a **Backend Software Engineer** from **Hyderabad, India
       Designing modular <b>Java & Spring Boot</b> services built for reliability and clean separation of concerns.
     </td>
     <td align="center" width="33%">
-      <h3>🔐 Security First</h3>
-      Implementing stateless <b>JWT auth</b>, role-based access control, and strict DTO validation.
+      <h3>🧩 Clean Architecture</h3>
+      Building modular <b>REST APIs</b>, well-structured microservices, and maintainable domain logic.
     </td>
     <td align="center" width="33%">
       <h3>🗄️ Data & Performance</h3>
@@ -116,7 +116,7 @@ I'm **Palash Dewangan**, a **Backend Software Engineer** from **Hyderabad, India
 <br/>
 
 ![REST APIs](https://img.shields.io/badge/REST_APIs-0f1a17?style=flat-square&logo=fastapi&logoColor=6DB33F)
-![JWT Auth](https://img.shields.io/badge/JWT_Security-0f1a17?style=flat-square&logo=jsonwebtokens&logoColor=FFB454)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-0f1a17?style=flat-square&logo=springboot&logoColor=FFB454)
 ![Microservices](https://img.shields.io/badge/Microservices-0f1a17?style=flat-square&logo=docker&logoColor=6DB33F)
 ![System Design](https://img.shields.io/badge/System_Design-0f1a17?style=flat-square&logo=diagramsdotnet&logoColor=FFB454)
 ![DSA](https://img.shields.io/badge/DSA-0f1a17?style=flat-square&logo=leetcode&logoColor=6DB33F)
